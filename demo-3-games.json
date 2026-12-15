@@ -3,95 +3,61 @@
   "version": 1,
   "packages": [
     {
-      "titleId": "PPSA21755",
-      "title": "Iron Lung",
+      "titleId": "PPSA17697",
+      "title": "Yatzi",
       "version": "01.000.100",
       "category": "game",
-      "posterUrl": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_2/Iron_Lung.avif",
-      "description": "Format: FPKG · Folder · Backport\nTags: PPSA21755, v1.000.100, 4.xx, USA\nSize: 253 MB\nBP = Backport\nGAME = le jeu · UPD = mise a jour · DLC = contenu additionnel · FIX = binaire a deposer",
+      "posterUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co7c2e.jpg",
+      "description": "Format: FPKG · exFAT · Backport\nTags: PPSA17697, v1.000.100, 4.xx, 8.xx, USA\nSize: 390 MB\nBP = Backport\nGAME = le jeu · UPD = mise a jour · DLC = contenu additionnel · FIX = binaire a deposer",
       "downloadLinks": [
         {
-          "name": "[FIX exFAT Dump BP]",
-          "url": "https://link-vault.org/c/Dcb7pRX0#DataNodes",
-          "group": "exFAT · Dump",
-          "mirror": "Data",
-          "fileName": "Iron Lung (v01.000.100) - BP 4.xx - PPSA21755 - Dump"
-        },
-        {
-          "name": "[FIX FPKG BP 4.xx]",
-          "url": "https://link-vault.org/c/DlAUk6G7#AkiraBox",
+          "name": "[GAME exFAT BP 4.xx 699 Mo]",
+          "url": "https://akirabox.com/ex5z25RqD3Kq/file",
           "group": "exFAT · Backport 4.xx",
           "mirror": "Akia",
-          "fileName": "Iron Lung (v01.000.100) - BP 4.xx - PPSA21755 - FPKG"
-        }
-      ],
-      "sizeBytes": 265289728,
-      "downloadSource": "https://phoenixdl.com",
-      "source": [
-        "FPKG · Folder · Backport"
-      ],
-      "fileFormat": [
-        "Backport",
-        "FPKG",
-        "Folder",
-        "PKG",
-        "APR-EMU",
-        "Backport 4.xx"
-      ],
-      "_enrichedAt": "2026-11-29T05:12:58.092934+00:00",
-      "_rawgMatched": false,
-      "formatLabel": "FPKG · Folder · Backport"
-    },
-    {
-      "titleId": "PPSA07053",
-      "title": "Coffee Talk Episode 2 Hibiscus & Butterfly",
-      "version": "01.120.000",
-      "category": "game",
-      "posterUrl": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_2/Coffee_Talk_Episode_2_Hibiscus_Butterfly.jpg",
-      "description": "Format: FPKG · exFAT · Backport\nTags: PPSA07053, v01.120.000, EUR\nSize: 700 MB\nPassword: SuperPSX\nDUMP – Works on 4.xx and higherPS5 FPKG only works on 11.60 or below, use EXFAT if you are above\nBP = Backport\nGAME = le jeu · UPD = mise a jour · DLC = contenu additionnel · FIX = binaire a deposer",
-      "downloadLinks": [
-        {
-          "name": "[GAME exFAT Dump 50 Go]",
-          "url": "https://link-vault.org/c/dR9sA3bE#DataNodes",
-          "group": "exFAT · Dump",
-          "mirror": "Data",
-          "fileName": "WWE 2K23 01.000 PPSA08106-[DLPSGAME.COM].rar",
-          "sizeBytes": 53536767344
+          "fileName": "PPSA17697.exfat",
+          "sizeBytes": 732954624
         },
         {
-          "name": "[GAME exFAT EUR]",
-          "url": "https://link-vault.org/c/gWmek69N",
-          "group": "exFAT",
-          "version": "01.120.000",
-          "mirror": "Multihost",
-          "fileName": "[SuperPSX]-C.T.EP.2-PPSA07053-EUR-(EXFAT)-PS5"
-        },
-        {
-          "name": "[FIX exFAT BP 4.xx 18 Mo EUR]",
-          "url": "https://link-vault.org/c/bMM6JQuk#AkiraBox",
+          "name": "[GAME exFAT BP 4.xx]",
+          "url": "https://vikingfile.com/f/MzpzaTRzCI",
           "group": "exFAT · Backport 4.xx",
-          "mirror": "Akia",
-          "fileName": "WWE 2K23 PPSA08106 v01.000.000 EUR.rar",
-          "sizeBytes": 18811453
+          "mirror": "Viki"
         },
         {
-          "name": "[#01 FIX BP EUR]",
-          "url": "https://link-vault.org/c/gO6Yonan",
-          "group": "Backport",
-          "version": "01.120.000",
-          "mirror": "Multihost",
-          "fileName": "[SuperPSX]-C.T.Episode.2-PPSA07053-EUR-Game (v01.120.000) (Backport 4.xx+)-PS5"
+          "name": "[GAME exFAT BP 4.xx]",
+          "url": "https://datanodes.to/9p6oam12ery2",
+          "group": "exFAT · Backport 4.xx",
+          "mirror": "Data"
         },
         {
-          "name": "[#02 FIX BP EUR]",
-          "url": "https://link-vault.org/c/QL6W6jYs",
-          "group": "Backport",
-          "version": "01.120.000",
-          "mirror": "Multihost",
-          "fileName": "[SuperPSX]-C.T.Episode.2-PPSA07053-EUR-Game (v01.120.000) (Backport 4.xx+)-(FPKG)-PS5"
+          "name": "[GAME exFAT BP 4.xx]",
+          "url": "https://filekeeper.net/d8tytc2tgc1h",
+          "group": "exFAT · Backport 4.xx",
+          "mirror": "Filek"
+        },
+        {
+          "name": "[GAME exFAT BP 4.xx]",
+          "url": "https://datavaults.co/ut3yxqxr9u2v",
+          "group": "exFAT · Backport 4.xx",
+          "mirror": "Vault"
+        },
+        {
+          "name": "[GAME APR-EMU]",
+          "url": "https://www.mediafire.com/file/lcfkkyy7wdbmk3y/[DLPSGAME.COM]-PPSA17697-Game+(v01.000.100)+[APR-EMU].rar/file",
+          "fileName": "[DLPSGAME.COM]-PPSA17697-Game+(v01.000.100)+[APR-EMU].rar",
+          "mirror": "Mediafire"
+        },
+        {
+          "name": "[FIX FPKG APR-EMU]",
+          "url": "https://www.rootz.so/d/1hNusq",
+          "group": "Standard",
+          "version": "01.000.100",
+          "fileName": "[DLPSGAME.COM]-PPSA17697-app0-(Fix).rar",
+          "mirror": "Rootz"
         }
       ],
-      "sizeBytes": 785383424,
+      "sizeBytes": 732954624,
       "downloadSource": "https://phoenixdl.com",
       "source": [
         "FPKG · exFAT · Backport"
@@ -99,68 +65,371 @@
       "fileFormat": [
         "Backport",
         "FPKG",
-        "Folder",
-        "PKG",
+        "exFAT",
         "APR-EMU",
         "Backport 4.xx",
-        "exFAT"
+        "RAR"
       ],
-      "_enrichedAt": "2026-11-19T05:12:30.054597+00:00",
-      "_rawgMatched": true,
+      "_enrichedAt": "2026-12-03T05:13:30.193882+00:00",
+      "_rawgMatched": false,
       "metadata": {
-        "rawgSlug": "coffee-talk-episode-2-hibiscus-butterfly",
-        "rawgName": "Coffee Talk Episode 2: Hibiscus & Butterfly",
-        "rating": 3.77,
+        "rawgSlug": "yatzi",
+        "rawgName": "Yatzi",
+        "rating": 0.0,
         "metacritic": null,
-        "released": "2023-04-20",
+        "released": "2024-03-26",
         "genres": [
           "Casual",
-          "Indie",
-          "Adventure",
-          "Simulation"
-        ],
-        "rawgBackground": "https://media.rawg.io/media/games/5a5/5a51939b8ab2396430f8875118876601.jpg"
+          "Strategy"
+        ]
       },
+      "_igdbEnrichedAt": "2026-06-28T21:57:45.210431+00:00",
+      "_igdbMatched": true,
       "formatLabel": "FPKG · exFAT · Backport"
     },
     {
-      "titleId": "PPSA31872",
-      "title": "Ball X Pit",
-      "version": "01.301.000",
+      "titleId": "PPSA16617",
+      "title": "The Lord of The Rings Return to Moria",
+      "version": "01.000",
       "category": "game",
-      "posterUrl": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_2/Ball_X_Pit.jpg",
-      "description": "Format: FPKG · Folder · Backport\nTags: PPSA31872, v1.301.000, 4.xx, USA\nSize: 595 MB\nBP = Backport\nGAME = le jeu · UPD = mise a jour · DLC = contenu additionnel · FIX = binaire a deposer",
+      "posterUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co7a7g.jpg",
+      "description": "Format: FPKG · Backport 4.xx\nTags: PPSA16617, v1.000, 4.xx, 7.xx\nBP = Backport\nGAME = le jeu · UPD = mise a jour · DLC = contenu additionnel · FIX = binaire a deposer",
       "downloadLinks": [
         {
-          "name": "[FIX exFAT Dump BP]",
-          "url": "https://link-vault.org/c/J8JtDiVJ#DataNodes",
-          "group": "exFAT · Dump",
-          "mirror": "Data",
-          "fileName": "Ball X Pit (v01.301) - BP 4.xx - PPSA31872 - Dump"
+          "name": "[GAME FPKG USA]",
+          "url": "https://1fichier.com/?642qlziclgzspsm7kxr2",
+          "group": "Standard",
+          "version": "01.000",
+          "region": "USA",
+          "editionId": "PPSA16617",
+          "mirror": "1File"
         },
         {
-          "name": "[FIX FPKG BP 4.xx]",
-          "url": "https://link-vault.org/c/5v4-JfiC#AkiraBox",
-          "group": "exFAT · Backport 4.xx",
+          "name": "[GAME FPKG 10 Go EUR]",
+          "url": "https://akirabox.com/2bJG84p75GOB/file",
+          "group": "Standard",
+          "version": "01.000",
+          "region": "EUR",
+          "editionId": "PPSA16618",
           "mirror": "Akia",
-          "fileName": "Ball X Pit (v01.301) - BP 4.xx - PPSA31872 - FPKG"
+          "fileName": "01.000 PPSA16618-[DLPSGAME.COM].rar",
+          "sizeBytes": 10812580167
+        },
+        {
+          "name": "[GAME FPKG 10 Go EUR]",
+          "url": "https://vikingfile.com/f/XbCDY6UVtA",
+          "group": "Standard",
+          "version": "01.000",
+          "region": "EUR",
+          "editionId": "PPSA16618",
+          "fileName": "01.000 PPSA16618-[DLPSGAME.COM].rar",
+          "sizeBytes": 10812580167,
+          "mirror": "Viki"
+        },
+        {
+          "name": "[#01 GAME FPKG EUR]",
+          "url": "https://1fichier.com/?rl925edcvantzq9ja8dz",
+          "group": "Standard",
+          "version": "01.000",
+          "region": "EUR",
+          "editionId": "PPSA16618",
+          "mirror": "1File"
+        },
+        {
+          "name": "[#02 GAME FPKG EUR]",
+          "url": "https://1fichier.com/?wo5bsmbpplro6o8s28h0",
+          "group": "Standard",
+          "version": "01.000",
+          "region": "EUR",
+          "editionId": "PPSA16618",
+          "mirror": "1File"
+        },
+        {
+          "name": "[GAME FPKG EUR]",
+          "url": "https://akirabox.com/BnkmWEZy2zR0/file",
+          "group": "Standard",
+          "version": "01.000",
+          "region": "EUR",
+          "editionId": "PPSA16618",
+          "mirror": "Akia"
+        },
+        {
+          "name": "[#03 GAME FPKG EUR]",
+          "url": "https://1fichier.com/?u6k8hk1sfddxhm39h15f",
+          "group": "Standard",
+          "version": "01.000",
+          "region": "EUR",
+          "editionId": "PPSA16618",
+          "mirror": "1File"
+        },
+        {
+          "name": "[#04 GAME FPKG EUR]",
+          "url": "https://1fichier.com/?dhm7ion78uc0vfw0s6kr",
+          "group": "Standard",
+          "version": "01.000",
+          "region": "EUR",
+          "editionId": "PPSA16618",
+          "mirror": "1File"
+        },
+        {
+          "name": "[GAME FPKG 5 Go USA]",
+          "url": "https://vikingfile.com/f/xB1npmZNFw",
+          "group": "Standard",
+          "version": "01.000",
+          "region": "USA",
+          "editionId": "PPSA16617",
+          "fileName": "The.Lord.of.the.Rings.Return.to.Moria.PS5-DUPLEX.part1.rar",
+          "sizeBytes": 5315022028,
+          "mirror": "Viki"
+        },
+        {
+          "name": "[GAME FPKG]",
+          "url": "https://1fichier.com/?yuqcreg2gzr9r6jxq4bg",
+          "group": "Standard",
+          "version": "01.000",
+          "mirror": "1File"
+        },
+        {
+          "name": "[FIX BP 4.xx 74 Mo USA]",
+          "url": "https://www.mediafire.com/file/jsoi7oiij6cws1z/[DLPSGAME.COM]-4xx[PPSA16618][01.000.000].zip/file",
+          "group": "Standard",
+          "version": "01.000",
+          "region": "USA",
+          "editionId": "PPSA16617",
+          "fileName": "[DLPSGAME.COM]-4xx[PPSA16618][01.000.000].zip",
+          "sizeBytes": 77758199,
+          "mirror": "Mediafire"
+        },
+        {
+          "name": "[FIX FPKG BP 74 Mo USA]",
+          "url": "https://akirabox.com/M2BGwWDXMGj4/file",
+          "group": "Standard",
+          "version": "01.000",
+          "region": "USA",
+          "editionId": "PPSA16617",
+          "mirror": "Akia",
+          "fileName": "[DLPSGAME.COM]-4xx[PPSA16618][01.000.000].zip",
+          "sizeBytes": 77762396
+        },
+        {
+          "name": "[FIX FPKG BP 74 Mo USA]",
+          "url": "https://vikingfile.com/f/e8qfBSIUpv",
+          "group": "Standard",
+          "version": "01.000",
+          "region": "USA",
+          "editionId": "PPSA16617",
+          "fileName": "[DLPSGAME.COM]-4xx[PPSA16618][01.000.000].zip",
+          "sizeBytes": 77762396,
+          "mirror": "Viki"
+        },
+        {
+          "name": "[FIX FPKG BP USA]",
+          "url": "https://rootz.so/d/1tIBP6",
+          "group": "Standard",
+          "version": "01.000",
+          "region": "USA",
+          "editionId": "PPSA16617",
+          "fileName": "[DLPSGAME.COM]-4xx[PPSA16618][01.000.000].zip",
+          "mirror": "Rootz"
+        },
+        {
+          "name": "[FIX BP 4.xx 74 Mo EUR]",
+          "url": "https://www.mediafire.com/file/qmm4bmvm2fl6lfw/4XX+PPSA16618+–+EUR+V1.00++The+Lord+of+The+Rings+Return+to+Moria++By+BADERLINK-[DLPSGAME.COM].zip/file",
+          "group": "Standard",
+          "version": "01.000",
+          "region": "EUR",
+          "editionId": "PPSA16618",
+          "fileName": "4XX+PPSA16618+–+EUR+V1.00++The+Lord+of+The+Rings+Return+to+Moria++By+BADERLINK-[DLPSGAME.COM].zip",
+          "sizeBytes": 77267673,
+          "mirror": "Mediafire"
+        },
+        {
+          "name": "[FIX FPKG BP 74 Mo EUR]",
+          "url": "https://akirabox.com/ex5z2Bb7nzKq/file",
+          "group": "Standard",
+          "version": "01.000",
+          "region": "EUR",
+          "editionId": "PPSA16618",
+          "mirror": "Akia",
+          "fileName": "4XX PPSA16618 – EUR V1.00  The Lord of The Rings Return to Moria  By BADERLINK-[DLPSGAME.COM].zip",
+          "sizeBytes": 77269565
+        },
+        {
+          "name": "[#01 FIX FPKG BP 74 Mo EUR]",
+          "url": "https://vikingfile.com/f/9nxq3Tvs0P",
+          "group": "Standard",
+          "version": "01.000",
+          "region": "EUR",
+          "editionId": "PPSA16618",
+          "fileName": "4XX PPSA16618 – EUR V1.00 The Lord of The Rings Return to Moria By BADERLINK-[DLPSGAME.COM].zip",
+          "sizeBytes": 77269565,
+          "mirror": "Viki"
+        },
+        {
+          "name": "[#01 FIX FPKG BP EUR]",
+          "url": "https://www.rootz.so/d/1jGqbA",
+          "group": "Standard",
+          "version": "01.000",
+          "region": "EUR",
+          "editionId": "PPSA16618",
+          "fileName": "4XX PPSA16618 – EUR V1.00  The Lord of The Rings Return to Moria  By BADERLINK-[DLPSGAME.COM].zip",
+          "mirror": "Rootz"
+        },
+        {
+          "name": "[FIX BP 5.xx 74 Mo EUR]",
+          "url": "https://www.mediafire.com/file/8ctvi8o4mcxvwc2/5XX+PPSA16618+–+EUR+V1.00++The+Lord+of+The+Rings+Return+to+Moria++By+BADERLINK-[DLPSGAME.COM].zip/file",
+          "group": "Standard",
+          "version": "01.000",
+          "region": "EUR",
+          "editionId": "PPSA16618",
+          "fileName": "5XX+PPSA16618+–+EUR+V1.00++The+Lord+of+The+Rings+Return+to+Moria++By+BADERLINK-[DLPSGAME.COM].zip",
+          "sizeBytes": 77267670,
+          "mirror": "Mediafire"
+        },
+        {
+          "name": "[#02 FIX FPKG BP 74 Mo EUR]",
+          "url": "https://vikingfile.com/f/DX7uG91uSi",
+          "group": "Standard",
+          "version": "01.000",
+          "region": "EUR",
+          "editionId": "PPSA16618",
+          "fileName": "5XX PPSA16618 – EUR V1.00 The Lord of The Rings Return to Moria By BADERLINK-[DLPSGAME.COM].zip",
+          "sizeBytes": 77269565,
+          "mirror": "Viki"
+        },
+        {
+          "name": "[#02 FIX FPKG BP EUR]",
+          "url": "https://www.rootz.so/d/acSlU",
+          "group": "Standard",
+          "version": "01.000",
+          "region": "EUR",
+          "editionId": "PPSA16618",
+          "fileName": "5XX PPSA16618 – EUR V1.00  The Lord of The Rings Return to Moria  By BADERLINK-[DLPSGAME.COM].zip",
+          "mirror": "Rootz"
+        },
+        {
+          "name": "[FIX FPKG BP 48 Mo EUR]",
+          "url": "https://akirabox.com/b5OzdjjoRmB8/file",
+          "group": "Standard",
+          "version": "01.000",
+          "region": "EUR",
+          "editionId": "PPSA16618",
+          "mirror": "Akia",
+          "fileName": "PPSA16618_The_Lord_of_the_Rings_Return_to_Moria_V1_00_Backport_6.rar",
+          "sizeBytes": 50457477
+        },
+        {
+          "name": "[FIX FPKG BP 48 Mo EUR]",
+          "url": "https://vikingfile.com/f/37YgdkKY3G",
+          "group": "Standard",
+          "version": "01.000",
+          "region": "EUR",
+          "editionId": "PPSA16618",
+          "fileName": "PPSA16618_The_Lord_of_the_Rings_Return_to_Moria_V1_00_Backport_6.rar",
+          "sizeBytes": 50457477,
+          "mirror": "Viki"
         }
       ],
-      "sizeBytes": 623902720,
       "downloadSource": "https://phoenixdl.com",
       "source": [
-        "FPKG · Folder · Backport"
+        "FPKG · Backport 4.xx"
       ],
       "fileFormat": [
-        "Backport",
         "FPKG",
-        "Folder",
-        "PKG",
-        "Backport 4.xx"
+        "ZIP",
+        "Backport 4.xx",
+        "Backport 5.xx",
+        "Backport 6.xx"
       ],
-      "_enrichedAt": "2026-12-01T05:25:02.046946+00:00",
-      "_rawgMatched": false,
-      "formatLabel": "FPKG · Folder · Backport"
+      "sizeBytes": 77758199,
+      "_enrichedAt": "2026-11-25T05:13:53.351661+00:00",
+      "_rawgMatched": true,
+      "metadata": {
+        "rawgSlug": "the-lord-of-the-rings-return-to-moria",
+        "rawgName": "The Lord of the Rings: Return to Moria",
+        "rating": 3.24,
+        "metacritic": null,
+        "released": "2023-10-24",
+        "genres": [
+          "Adventure",
+          "Action"
+        ],
+        "rawgBackground": "https://media.rawg.io/media/screenshots/d08/d084117899a164fecbdd7ece86e57c6d.jpg"
+      },
+      "_igdbEnrichedAt": "2026-06-28T21:57:10.699320+00:00",
+      "_igdbMatched": true,
+      "formatLabel": "FPKG · Backport 4.xx"
+    },
+    {
+      "titleId": "PPSA18528",
+      "title": "Mighty Morphin Power Rangers Ritas Rewind",
+      "version": "01.009",
+      "category": "game",
+      "posterUrl": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_1/Mighty_Morphin_Power_Rangers_Ritas_Rewind.avif",
+      "description": "Format: Backport\nBP = Backport\nGAME = le jeu · UPD = mise a jour · DLC = contenu additionnel · FIX = binaire a deposer",
+      "downloadLinks": [
+        {
+          "name": "[GAME exFAT BP 4.xx 736 Mo]",
+          "url": "https://akirabox.com/0rpmvprrazRg/file",
+          "group": "exFAT · Backport 4.xx",
+          "mirror": "Akia",
+          "fileName": "PPSA18528.exfat",
+          "sizeBytes": 771751936
+        },
+        {
+          "name": "[GAME exFAT BP 4.xx 736 Mo]",
+          "url": "https://vikingfile.com/f/fSDeEdGGYH",
+          "group": "exFAT · Backport 4.xx",
+          "fileName": "PPSA18528.exfat",
+          "sizeBytes": 771751936,
+          "mirror": "Viki"
+        },
+        {
+          "name": "[GAME exFAT BP 4.xx 736 Mo]",
+          "url": "https://datanodes.to/dw9ggs5nuvgk",
+          "group": "exFAT · Backport 4.xx",
+          "fileName": "PPSA18528.exfat",
+          "sizeBytes": 771751936,
+          "mirror": "Data"
+        },
+        {
+          "name": "[GAME exFAT BP 4.xx 736 Mo]",
+          "url": "https://filekeeper.net/7wypltj460rz",
+          "group": "exFAT · Backport 4.xx",
+          "fileName": "PPSA18528.exfat",
+          "sizeBytes": 771751936,
+          "mirror": "Filek"
+        },
+        {
+          "name": "[GAME exFAT BP 4.xx]",
+          "url": "https://datavaults.co/6jj1ob4zoi18",
+          "group": "exFAT · Backport 4.xx",
+          "fileName": "PPSA18528 exfat",
+          "mirror": "Vault"
+        }
+      ],
+      "sizeBytes": 771751936,
+      "downloadSource": "https://phoenixdl.com",
+      "source": [
+        "Backport"
+      ],
+      "fileFormat": [
+        "Backport"
+      ],
+      "_enrichedAt": "2026-11-15T05:12:34.755664+00:00",
+      "_rawgMatched": true,
+      "metadata": {
+        "rawgSlug": "mighty-morphin-power-rangers-ritas-rewind",
+        "rawgName": "Mighty Morphin Power Rangers: Rita's Rewind",
+        "rating": 0.0,
+        "metacritic": null,
+        "released": "2024-12-10",
+        "genres": [
+          "Action"
+        ],
+        "rawgBackground": "https://media.rawg.io/media/screenshots/a74/a7458dd39aaa05bd55411a1a914543f1.jpg"
+      },
+      "formatLabel": "Backport"
     }
   ]
 }
