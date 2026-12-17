@@ -59,7 +59,7 @@ Alterity Experience,PPSA12398,unknown,unknown,01.000.000
 Amber Alert,PPSA29016,unknown,unknown,01.000.002
 American Hero,PPSA09301,unknown,unknown,01.000.000
 Among Us,PPSA03596,unknown,unknown,1.0
-Ancient Weapon Holly,PPSA18126,unknown,unknown,01.200.002
+Ancient Weapon Holly,PPSA18126,Backport,"Backport, unknown",01.200.002
 Anger Foot,PPSA29043,FPKG · Folder · Backport,"Backport, FPKG, Folder, PKG, APR-EMU, Backport 4.xx",01.000.000
 Anglerfish,PPSA19779,unknown,unknown,02.000.000
 Animal Well,PPSA22520,exFAT · PKG · Backport,"Backport, exFAT, APR-EMU, Backport 4.xx, PKG",01.000.011
@@ -1147,6 +1147,7 @@ Predator Hunting Grounds,PPSA24179,exFAT · Folder · Backport,"Backport, exFAT,
 Prince of Persia The Lost Crown,PPSA10067,exFAT · Folder · Backport 4.xx,"exFAT, Folder, PKG, APR-EMU, Backport 4.xx, RAR",01.004.002
 Prince of Persia: The Lost Crown Complete Edition,PPSA10528,exFAT · Folder · Backport,"Backport, exFAT, Folder, PKG",01.004.001
 Project Nightmares Case 36 Henrietta Kedward,PPSA16027,unknown,unknown,02.000.000
+Project Songbird,PPSA32313,Backport,Backport,02.000
 Project Wingman Frontline 59,PPSA07485,unknown,unknown,01.001.000
 Propagation Paradise Hotel,PPSA15878,Backport,Backport,01.000
 Psi Ops The Mindgate Conspiracy,PPSA31935,unknown,unknown,01.000.003
@@ -1282,6 +1283,7 @@ Scarlet Nexus,PPSA02174,exFAT · APR-EMU,"exFAT, APR-EMU",01.008.000
 Scars Above,PPSA08597,FPKG · exFAT · Backport,"Backport, FPKG, exFAT, Backport 4.xx, PKG, Backport 5.xx",01.003
 Scary Bucketman,PPSA31220,unknown,unknown,01.000.000
 SCHIZOPHRENIA,PPSA34935,unknown,unknown,01.000.001
+Scholars Mate,PPSA25391,Backport,Backport,01.000
 Scorn,PPSA07850,exFAT · Folder · Backport,"Backport, exFAT, Folder, Backport 4.xx, Backport 6.xx, PKG, ZIP, Backport 5.xx",00.100.000
 Scott Pilgrim EX,PPSA28238,unknown,unknown,03.000.000
 Screamer,PPSA26092,exFAT · Folder · Backport 4.xx,"exFAT, Folder, PKG, Backport 4.xx, Backport 5.xx, Backport 10.xx",01.002
@@ -1583,7 +1585,7 @@ The Legend of Heroes Trails of Cold Steel 3,PPSA17672,unknown,unknown,01.001.000
 The Legend of Heroes Trails of Cold Steel 4,PPSA17675,unknown,unknown,01.001.000
 The Legend of Heroes Trails through Daybreak 2 Ultimate Edition,PPSA24326,FPKG · Folder · Backport,"Backport, FPKG, Folder, PKG, APR-EMU, Backport 4.xx",01.002.000
 The Legend of Heroes Trails through Daybreak Ultimate Edition,PPSA18986,FPKG · exFAT,"exFAT, FPKG, PKG",01.002.000
-The Legend of Heroes Trails to Azure,PPSA36140,unknown,unknown,01.002.005
+The Legend of Heroes Trails to Azure,PPSA36140,Backport,"Backport, unknown",01.002.005
 The Legend of Tianding,PPSA07262,Backport 4.xx,Backport 4.xx,01.000.300
 The Light Brigade,PPSA12562,exFAT · PKG · Backport 4.xx,"exFAT, RAR, ZIP, Backport 4.xx, PKG",02.013
 The Long Dark,PPSA30659,FPKG · Folder · Backport,"Backport, FPKG, Folder, PKG, APR-EMU, Backport 4.xx",02.055.000
