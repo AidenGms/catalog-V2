@@ -3,136 +3,405 @@
   "version": 1,
   "packages": [
     {
-      "titleId": "PPSA27038",
-      "title": "Monument Valley",
-      "version": "01.001",
+      "titleId": "PPSA16256",
+      "title": "Metal Gear Solid Master Collection Vol 1 Bonus Content",
+      "version": "01.510.000",
       "category": "game",
-      "posterUrl": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_3/Monument_Valley.avif",
-      "description": "Format: Backport\nBP = Backport\nGAME = le jeu · UPD = mise a jour · DLC = contenu additionnel · FIX = binaire a deposer",
+      "posterUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobtal.jpg",
+      "description": "Format: exFAT · Folder · Backport\nTags: PPSA16256, v1.500, 4.xx, USA\nSize: 350 MB\nBP = Backport\nGAME = le jeu · UPD = mise a jour · DLC = contenu additionnel · FIX = binaire a deposer",
       "downloadLinks": [
         {
-          "name": "[FIX exFAT Dump BP]",
-          "url": "https://link-vault.org/c/eTXQrWlb#AkiraBox",
-          "group": "exFAT · Dump",
-          "mirror": "Akia",
-          "fileName": "Monument Valley (v01.001) - BP 4.xx - PPSA27038 - Dump"
-        },
-        {
-          "name": "[FIX FPKG BP 4.xx]",
-          "url": "https://link-vault.org/c/3jqXprhw#AkiraBox",
+          "name": "[GAME exFAT BP 4.xx 351 Mo]",
+          "url": "https://akirabox.com/l76mZrd5bman/file",
           "group": "exFAT · Backport 4.xx",
           "mirror": "Akia",
-          "fileName": "Monument Valley (v01.001) - BP 4.xx - PPSA27038 - FPKG"
-        }
-      ],
-      "sizeBytes": 505413632,
-      "downloadSource": "https://phoenixdl.com",
-      "source": [
-        "Backport"
-      ],
-      "fileFormat": [
-        "Backport"
-      ],
-      "_enrichedAt": "2026-12-11T05:12:30.775167+00:00",
-      "_rawgMatched": true,
-      "metadata": {
-        "rawgSlug": "monument-valley-panoramic-edition",
-        "rawgName": "Monument Valley: Panoramic Edition",
-        "rating": 3.96,
-        "metacritic": null,
-        "released": "2022-07-12",
-        "genres": [
-          "Casual",
-          "Indie",
-          "Strategy",
-          "Adventure"
-        ],
-        "rawgBackground": "https://media.rawg.io/media/screenshots/16e/16ee56f19c22284d38e6b028496b7f24.jpg"
-      },
-      "formatLabel": "Backport"
-    },
-    {
-      "titleId": "PPSA28061",
-      "title": "Earthion",
-      "version": "01.006",
-      "category": "game",
-      "posterUrl": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_2/Earthion.avif",
-      "description": "Format: exFAT · PKG · Backport\nTags: PPSA28061, v1.006, 4.xx, USA\nSize: 178 MB\nBP = Backport\nGAME = le jeu · UPD = mise a jour · DLC = contenu additionnel · FIX = binaire a deposer",
-      "downloadLinks": [
-        {
-          "name": "[GAME exFAT BP 4.xx 178 Mo]",
-          "url": "https://akirabox.com/k0emb0ovVzVb/file",
-          "group": "exFAT · Backport 4.xx",
-          "fileName": "PPSA28061.exfat",
-          "sizeBytes": 186646528,
-          "mirror": "Akia"
+          "fileName": "PPSA16256.exfat",
+          "sizeBytes": 368050176
         },
         {
-          "name": "[GAME exFAT BP 4.xx 178 Mo]",
-          "url": "https://vikingfile.com/f/NXXho74hTF",
+          "name": "[GAME exFAT BP 4.xx 351 Mo]",
+          "url": "https://vikingfile.com/f/0lPhxj5mQy",
           "group": "exFAT · Backport 4.xx",
-          "fileName": "PPSA28061.exfat",
-          "sizeBytes": 186646528,
+          "fileName": "PPSA16256.exfat",
+          "sizeBytes": 368050176,
           "mirror": "Viki"
         },
         {
-          "name": "[GAME exFAT BP 4.xx 178 Mo]",
-          "url": "https://datanodes.to/5rvtggswn0qf",
+          "name": "[GAME exFAT BP 4.xx 351 Mo]",
+          "url": "https://datanodes.to/187p3mbd4k38",
           "group": "exFAT · Backport 4.xx",
-          "fileName": "PPSA28061.exfat",
-          "sizeBytes": 186646528,
+          "fileName": "PPSA16256.exfat",
+          "sizeBytes": 368050176,
           "mirror": "Data"
         },
         {
-          "name": "[GAME exFAT BP 4.xx 178 Mo]",
-          "url": "https://filekeeper.net/lctcilx7jhep",
+          "name": "[GAME exFAT BP 4.xx 351 Mo]",
+          "url": "https://filekeeper.net/72925no3ay0c",
           "group": "exFAT · Backport 4.xx",
-          "fileName": "PPSA28061.exfat",
-          "sizeBytes": 186646528,
+          "fileName": "PPSA16256.exfat",
+          "sizeBytes": 368050176,
           "mirror": "Filek"
         },
         {
           "name": "[GAME exFAT BP 4.xx]",
-          "url": "https://datavaults.co/r3n53caidedg",
+          "url": "https://datavaults.co/3olg7phat4n4",
           "group": "exFAT · Backport 4.xx",
-          "fileName": "PPSA28061 exfat",
+          "fileName": "PPSA16256 exfat",
           "mirror": "Vault"
         },
         {
-          "name": "[GAME PKG USA]",
-          "url": "https://vikingfile.com/f/KnFrFTDz8h",
+          "name": "[#01 GAME Folder USA]",
+          "url": "https://1fichier.com/?lmn967owagqzuut45um1",
           "group": "Standard",
-          "version": "01.006",
-          "fileName": "[SuperPSX]-Earthion-PPSA28061-USA-Game (v01.006)-PS5.rar",
-          "mirror": "Viki"
-        },
-        {
-          "name": "[#01 GAME PKG USA]",
-          "url": "https://www.rootz.so/d/Sw1Kq",
-          "group": "Standard",
-          "version": "01.006",
-          "fileName": "[SuperPSX]-Earthion-PPSA28061-USA-Game (v01.006)-PS5.rar",
-          "mirror": "Rootz"
-        },
-        {
-          "name": "[GAME PKG]",
-          "url": "https://1fichier.com/?bly1tpz6cewe0g7hdc9w&af=4186346",
-          "group": "Standard",
-          "version": "01.006",
+          "region": "USA",
+          "editionId": "PPSA16256",
           "mirror": "1File"
         },
         {
-          "name": "[#02 GAME PKG USA]",
-          "url": "https://www.rootz.so/d/ma704",
+          "name": "[#02 GAME Folder USA]",
+          "url": "https://1fichier.com/?v9ples9cagabl331hkyf",
           "group": "Standard",
-          "version": "01.006",
           "region": "USA",
-          "editionId": "PPSA28061",
-          "fileName": "[DLPSGAME.COM]-PPSA28061.rar",
+          "editionId": "PPSA16256",
+          "mirror": "1File"
+        },
+        {
+          "name": "[#03 GAME Folder USA]",
+          "url": "https://1fichier.com/?uj1tuqc1gf4w9rqu8sza",
+          "group": "Standard",
+          "region": "USA",
+          "editionId": "PPSA16256",
+          "mirror": "1File"
+        },
+        {
+          "name": "[FIX Folder 207 Mo USA]",
+          "url": "https://akirabox.com/0rpmv6pnamRg/file",
+          "group": "Standard",
+          "region": "USA",
+          "editionId": "PPSA16256",
+          "mirror": "Akia",
+          "fileName": "PPSA16256-[DLPSGAME.COM].rar",
+          "sizeBytes": 217390776
+        },
+        {
+          "name": "[FIX Folder 207 Mo USA]",
+          "url": "https://vikingfile.com/f/NFurvzmzQC",
+          "group": "Standard",
+          "region": "USA",
+          "editionId": "PPSA16256",
+          "fileName": "PPSA16256-[DLPSGAME.COM].rar",
+          "sizeBytes": 217390776,
+          "mirror": "Viki"
+        },
+        {
+          "name": "[FIX BP 4.xx 6 Mo USA]",
+          "url": "https://www.mediafire.com/file/h0ufw5h1ftbn17s/Backport_4XX+PPSA16256_–_USA_v01_000_Metal_Gear_Solid_Classic__By-[DLPSGAME.COM].zip/file",
+          "group": "Standard",
+          "region": "USA",
+          "editionId": "PPSA16256",
+          "fileName": "Backport_4XX+PPSA16256_–_USA_v01_000_Metal_Gear_Solid_Classic__By-[DLPSGAME.COM].zip",
+          "sizeBytes": 6815020,
+          "mirror": "Mediafire"
+        },
+        {
+          "name": "[FIX Folder BP 6 Mo USA]",
+          "url": "https://akirabox.com/EL73g6QPAm9B/file",
+          "group": "Standard",
+          "region": "USA",
+          "editionId": "PPSA16256",
+          "mirror": "Akia",
+          "fileName": "Backport_4XX PPSA16256_–_USA_v01_000_Metal_Gear_Solid_Classic__By-[DLPSGAME.COM].zip",
+          "sizeBytes": 6815744
+        },
+        {
+          "name": "[FIX Folder BP 6 Mo USA]",
+          "url": "https://vikingfile.com/f/RQ5Ktwh9CE",
+          "group": "Standard",
+          "region": "USA",
+          "editionId": "PPSA16256",
+          "fileName": "Backport_4XX PPSA16256_–_USA_v01_000_Metal_Gear_Solid_Classic__By-[DLPSGAME.COM].zip",
+          "mirror": "Viki",
+          "sizeBytes": 6815744
+        },
+        {
+          "name": "[#01 FIX Folder BP USA]",
+          "url": "https://www.rootz.so/d/29rpdQ",
+          "group": "Standard",
+          "region": "USA",
+          "editionId": "PPSA16256",
+          "fileName": "Backport_4XX PPSA16256_–_USA_v01_000_Metal_Gear_Solid_Classic__By-[DLPSGAME.COM].zip",
+          "mirror": "Rootz"
+        },
+        {
+          "name": "[FIX BP 5.xx 7 Mo USA]",
+          "url": "https://www.mediafire.com/file/1qw7ln5rgw8ygpy/Backport_5xx+PPSA16256_–_USA_v01_000_Metal_Gear_Solid_Classic_Backport_5xx_By-[DLPSGAME.COM].zip/file",
+          "group": "Standard",
+          "region": "USA",
+          "editionId": "PPSA16256",
+          "fileName": "Backport_5xx+PPSA16256_–_USA_v01_000_Metal_Gear_Solid_Classic_Backport_5xx_By-[DLPSGAME.COM].zip",
+          "sizeBytes": 7362911,
+          "mirror": "Mediafire"
+        },
+        {
+          "name": "[FIX Folder BP 7 Mo USA]",
+          "url": "https://akirabox.com/vgKGxDpwQG8Q/file",
+          "group": "Standard",
+          "region": "USA",
+          "editionId": "PPSA16256",
+          "mirror": "Akia",
+          "fileName": "Backport_5xx PPSA16256_–_USA_v01_000_Metal_Gear_Solid_Classic_Backport_5xx_By-[DLPSGAME.COM].zip",
+          "sizeBytes": 7361003
+        },
+        {
+          "name": "[FIX Folder BP 7 Mo USA]",
+          "url": "https://vikingfile.com/f/VH57jQENnL",
+          "group": "Standard",
+          "region": "USA",
+          "editionId": "PPSA16256",
+          "fileName": "Backport_5xx PPSA16256_–_USA_v01_000_Metal_Gear_Solid_Classic_Backport_5xx_By-[DLPSGAME.COM].zip",
+          "mirror": "Viki",
+          "sizeBytes": 7361003
+        },
+        {
+          "name": "[#02 FIX Folder BP USA]",
+          "url": "https://www.rootz.so/d/11DRjc",
+          "group": "Standard",
+          "region": "USA",
+          "editionId": "PPSA16256",
+          "fileName": "Backport_5xx PPSA16256_–_USA_v01_000_Metal_Gear_Solid_Classic_Backport_5xx_By-[DLPSGAME.COM].zip",
           "mirror": "Rootz"
         }
       ],
-      "sizeBytes": 186646528,
+      "sizeBytes": 367001600,
+      "downloadSource": "https://phoenixdl.com",
+      "source": [
+        "exFAT · Folder · Backport"
+      ],
+      "fileFormat": [
+        "Backport",
+        "exFAT",
+        "Folder",
+        "Backport 4.xx",
+        "ZIP",
+        "Backport 5.xx"
+      ],
+      "_enrichedAt": "2026-11-25T05:13:11.955167+00:00",
+      "_rawgMatched": true,
+      "metadata": {
+        "rawgSlug": "metal-gear-solid-master-collection-vol-1",
+        "rawgName": "Metal Gear Solid Master Collection Vol. 1",
+        "rating": 3.4,
+        "metacritic": null,
+        "released": "2023-10-23",
+        "genres": [
+          "Action"
+        ],
+        "rawgBackground": "https://media.rawg.io/media/games/565/565f65a11d90cc883f7b815a29eb7f02.jpg"
+      },
+      "_igdbEnrichedAt": "2026-06-28T22:25:01.182935+00:00",
+      "_igdbMatched": true,
+      "formatLabel": "exFAT · Folder · Backport"
+    },
+    {
+      "titleId": "PPSA22636",
+      "title": "The Bridge Curse 2 The Extrication",
+      "version": "01.000",
+      "category": "game",
+      "posterUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co71ql.jpg",
+      "description": "Format: Folder · Backport 4.xx\nTags: PPSA22636, v1.000, 4.xx, 5.xx\nBP = Backport\nGAME = le jeu · UPD = mise a jour · DLC = contenu additionnel · FIX = binaire a deposer",
+      "downloadLinks": [
+        {
+          "name": "[GAME Folder 5 Go]",
+          "url": "https://akirabox.com/0rpmv67RZmRg/file",
+          "group": "Standard",
+          "version": "01.000",
+          "mirror": "Akia",
+          "fileName": "01.000 PPSA22636-[DLPSGAME.COM].rar",
+          "sizeBytes": 5798205849
+        },
+        {
+          "name": "[GAME Folder]",
+          "url": "https://vikingfile.com/f/JEGoaqt2sI",
+          "group": "Standard",
+          "version": "01.000",
+          "fileName": "01.000 PPSA22636-[DLPSGAME.COM].rar",
+          "mirror": "Viki"
+        },
+        {
+          "name": "[GAME Folder]",
+          "url": "https://1fichier.com/?ft84a4mtrpvkuw0xg0pa",
+          "group": "Standard",
+          "version": "01.000",
+          "mirror": "1File"
+        },
+        {
+          "name": "[FIX BP 4.xx 54 Mo]",
+          "url": "https://www.mediafire.com/file/qgrm78onc6fz078/4XX+PPSA22636+–+EUR+V1.00++The+Bridge+Curse+2+The+Extrication++By+BADERLINK-[DLPSGAME.COM].zip/file",
+          "version": "01.000",
+          "fileName": "4XX+PPSA22636+–+EUR+V1.00++The+Bridge+Curse+2+The+Extrication++By+BADERLINK-[DLPSGAME.COM].zip",
+          "sizeBytes": 56470274,
+          "mirror": "Mediafire"
+        },
+        {
+          "name": "[FIX Folder BP 55 Mo USA]",
+          "url": "https://akirabox.com/Pbe3Pdj5L3lX/file",
+          "version": "01.000",
+          "mirror": "Akia",
+          "fileName": "5XX PPSA11039 – USA  v01.000 The Caligula Effect 2  By BADERLINK-[DLPSGAME.COM].zip",
+          "sizeBytes": 57975767
+        },
+        {
+          "name": "[#01 FIX Folder BP 54 Mo EUR]",
+          "url": "https://vikingfile.com/f/p4OrpVLuBP",
+          "version": "01.000",
+          "fileName": "4XX PPSA22636 – EUR V1.00 The Bridge Curse 2 The Extrication By BADERLINK-[DLPSGAME.COM].zip",
+          "mirror": "Viki",
+          "sizeBytes": 56465817
+        },
+        {
+          "name": "[#01 FIX Folder BP EUR]",
+          "url": "https://www.rootz.so/d/16gmDg",
+          "version": "01.000",
+          "fileName": "4XX PPSA22636 – EUR V1.00  The Bridge Curse 2 The Extrication  By BADERLINK-[DLPSGAME.COM].zip",
+          "mirror": "Rootz"
+        },
+        {
+          "name": "[FIX BP 5.xx 54 Mo]",
+          "url": "https://www.mediafire.com/file/arrg9oixlz2m2dy/5XX+PPSA22636+–+EUR+V1.00++The+Bridge+Curse+2+The+Extrication++By+BADERLINK-[DLPSGAME.COM].zip/file",
+          "version": "01.000",
+          "fileName": "5XX+PPSA22636+–+EUR+V1.00++The+Bridge+Curse+2+The+Extrication++By+BADERLINK-[DLPSGAME.COM].zip",
+          "sizeBytes": 56470271,
+          "mirror": "Mediafire"
+        },
+        {
+          "name": "[FIX Folder BP 54 Mo EUR]",
+          "url": "https://akirabox.com/k0embjXoWmVb/file",
+          "version": "01.000",
+          "mirror": "Akia",
+          "fileName": "5XX PPSA22636 – EUR V1.00  The Bridge Curse 2 The Extrication  By BADERLINK-[DLPSGAME.COM].zip",
+          "sizeBytes": 56465817
+        },
+        {
+          "name": "[#02 FIX Folder BP 54 Mo EUR]",
+          "url": "https://vikingfile.com/f/7hM0MehMFS",
+          "version": "01.000",
+          "fileName": "5XX PPSA22636 – EUR V1.00 The Bridge Curse 2 The Extrication By BADERLINK-[DLPSGAME.COM].zip",
+          "mirror": "Viki",
+          "sizeBytes": 56465817
+        },
+        {
+          "name": "[#02 FIX Folder BP EUR]",
+          "url": "https://www.rootz.so/d/24FBQ",
+          "version": "01.000",
+          "fileName": "5XX PPSA22636 – EUR V1.00  The Bridge Curse 2 The Extrication  By BADERLINK-[DLPSGAME.COM].zip",
+          "mirror": "Rootz"
+        }
+      ],
+      "downloadSource": "https://phoenixdl.com",
+      "source": [
+        "Folder · Backport 4.xx"
+      ],
+      "fileFormat": [
+        "Folder",
+        "Backport 4.xx",
+        "ZIP",
+        "Backport 5.xx"
+      ],
+      "sizeBytes": 56470274,
+      "_enrichedAt": "2026-11-25T05:13:50.424278+00:00",
+      "_rawgMatched": true,
+      "metadata": {
+        "rawgSlug": "the-bridge-curse-2-the-extrication",
+        "rawgName": "The Bridge Curse 2: The Extrication",
+        "rating": 0.0,
+        "metacritic": null,
+        "released": "2024-05-09",
+        "genres": [
+          "Adventure",
+          "Action"
+        ],
+        "rawgBackground": "https://media.rawg.io/media/games/12d/12d27964a9dfd503a820ea4d74a5a146.jpg"
+      },
+      "_igdbEnrichedAt": "2026-06-28T21:57:04.936353+00:00",
+      "_igdbMatched": true,
+      "formatLabel": "Folder · Backport 4.xx"
+    },
+    {
+      "titleId": "PPSA22520",
+      "title": "Animal Well",
+      "version": "01.000.011",
+      "category": "game",
+      "posterUrl": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_2/Animal_Well.avif",
+      "description": "Format: exFAT · PKG · Backport\nTags: PPSA22520, v1.000.011, 4.xx, JPN\nSize: 214 MB\nBP = Backport\nGAME = le jeu · UPD = mise a jour · DLC = contenu additionnel · FIX = binaire a deposer",
+      "downloadLinks": [
+        {
+          "name": "[GAME exFAT BP 4.xx 214 Mo]",
+          "url": "https://akirabox.com/ex5z25ZMD3Kq/file",
+          "group": "exFAT · Backport 4.xx",
+          "fileName": "PPSA22520.exfat",
+          "sizeBytes": 224395264,
+          "mirror": "Akia"
+        },
+        {
+          "name": "[GAME exFAT BP 4.xx 214 Mo]",
+          "url": "https://vikingfile.com/f/43eZLaAaei",
+          "group": "exFAT · Backport 4.xx",
+          "fileName": "PPSA22520.exfat",
+          "sizeBytes": 224395264,
+          "mirror": "Viki"
+        },
+        {
+          "name": "[GAME exFAT BP 4.xx 214 Mo]",
+          "url": "https://datanodes.to/8qybxaww5f53",
+          "group": "exFAT · Backport 4.xx",
+          "fileName": "PPSA22520.exfat",
+          "sizeBytes": 224395264,
+          "mirror": "Data"
+        },
+        {
+          "name": "[GAME exFAT BP 4.xx 214 Mo]",
+          "url": "https://filekeeper.net/gjpncrvj6jvt",
+          "group": "exFAT · Backport 4.xx",
+          "fileName": "PPSA22520.exfat",
+          "sizeBytes": 224395264,
+          "mirror": "Filek"
+        },
+        {
+          "name": "[GAME exFAT BP 4.xx]",
+          "url": "https://datavaults.co/nc0l0xojv5vj",
+          "group": "exFAT · Backport 4.xx",
+          "fileName": "PPSA22520 exfat",
+          "mirror": "Vault"
+        },
+        {
+          "name": "[GAME PKG APR-EMU JPN]",
+          "url": "https://vikingfile.com/f/uAHfeN39mn",
+          "group": "Standard",
+          "version": "01.000.011",
+          "fileName": "[SuperPSX]-Animal.Well-PPSA22520-JPN-Game (v01.000.011)-PS5.rar",
+          "mirror": "Viki"
+        },
+        {
+          "name": "[GAME PKG APR-EMU JPN]",
+          "url": "https://www.rootz.so/d/1pYZlI",
+          "group": "Standard",
+          "version": "01.000.011",
+          "region": "JPN",
+          "editionId": "PPSA22520",
+          "fileName": "[DLPSGAME.COM]-01.000.011 PPSA22520.rar",
+          "mirror": "Rootz"
+        },
+        {
+          "name": "[FIX PKG APR-EMU 99 Mo JPN]",
+          "url": "https://1fichier.com/?gjo6ih3qljohps27y0v9&af=4186346",
+          "group": "Standard",
+          "version": "01.000.011",
+          "fileName": "[SuperPSX]-Animal.Well-PPSA22520-JPN-Game (v01.000.011)-PS5.rar",
+          "sizeBytes": 103934853,
+          "mirror": "1File"
+        }
+      ],
+      "sizeBytes": 224395264,
       "downloadSource": "https://phoenixdl.com",
       "source": [
         "exFAT · PKG · Backport"
@@ -140,90 +409,26 @@
       "fileFormat": [
         "Backport",
         "exFAT",
+        "APR-EMU",
         "Backport 4.xx",
         "PKG"
       ],
-      "_enrichedAt": "2026-12-17T04:04:35.839858+00:00",
-      "_rawgMatched": false,
-      "formatLabel": "exFAT · PKG · Backport"
-    },
-    {
-      "titleId": "PPSA04354",
-      "title": "TOEM",
-      "version": "03.000.010",
-      "category": "game",
-      "posterUrl": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_1/TOEM.webp",
-      "description": "Format: FPKG · exFAT · Backport\nTags: PPSA04354, v03.000.010, USA\nSize: 500 MB\nPassword: SuperPSX\nDUMP – Works on 4.xx and higherPS5 FPKG only works on 11.60 or below, use EXFAT if you are above\nBP = Backport\nGAME = le jeu · UPD = mise a jour · DLC = contenu additionnel · FIX = binaire a deposer",
-      "downloadLinks": [
-        {
-          "name": "[GAME exFAT USA]",
-          "url": "https://link-vault.org/c/NpDf2r3c",
-          "group": "exFAT",
-          "version": "03.000.010",
-          "mirror": "Multihost",
-          "fileName": "[SuperPSX]-TOEM-PPSA04354-USA-(EXFAT)-PS5"
-        },
-        {
-          "name": "[FIX exFAT Dump BP]",
-          "url": "https://link-vault.org/c/08VbF4si#DataNodes",
-          "group": "exFAT · Dump",
-          "mirror": "Data",
-          "fileName": "TOEM (v03.000.010) – BP 4.xx – PPSA04354 - Dump"
-        },
-        {
-          "name": "[FIX FPKG BP 4.xx]",
-          "url": "https://link-vault.org/c/7StKbVRy#AkiraBox",
-          "group": "exFAT · Backport 4.xx",
-          "mirror": "Akia",
-          "fileName": "TOEM (v03.000.010) – BP 4.xx – PPSA04354 - FPKG"
-        },
-        {
-          "name": "[#01 FIX BP USA]",
-          "url": "https://link-vault.org/c/DPrTCxiv",
-          "group": "Backport",
-          "version": "03.000.010",
-          "mirror": "Multihost",
-          "fileName": "[SuperPSX]-TOEM-PPSA04354-USA-Game (v03.000.010) (Backport 4.xx+)-PS5"
-        },
-        {
-          "name": "[#02 FIX BP USA]",
-          "url": "https://link-vault.org/c/GKLB53qp",
-          "group": "Backport",
-          "version": "03.000.010",
-          "mirror": "Multihost",
-          "fileName": "[SuperPSX]-TOEM-PPSA04354-USA-Game (v03.000.010) (Backport 4.xx+)-(FPKG)-PS5"
-        }
-      ],
-      "sizeBytes": 556793856,
-      "downloadSource": "https://phoenixdl.com",
-      "source": [
-        "FPKG · exFAT · Backport"
-      ],
-      "fileFormat": [
-        "Backport",
-        "FPKG",
-        "Folder",
-        "PKG",
-        "APR-EMU",
-        "Backport 4.xx",
-        "exFAT"
-      ],
-      "_enrichedAt": "2026-11-19T05:12:46.113121+00:00",
+      "_enrichedAt": "2026-11-19T05:12:28.338900+00:00",
       "_rawgMatched": true,
       "metadata": {
-        "rawgSlug": "toem",
-        "rawgName": "TOEM",
-        "rating": 4.06,
-        "metacritic": 79,
-        "released": "2021-09-16",
+        "rawgSlug": "animal-well",
+        "rawgName": "Animal Well",
+        "rating": 4.24,
+        "metacritic": null,
+        "released": "2024-05-09",
         "genres": [
-          "Casual",
           "Indie",
-          "Adventure"
+          "Adventure",
+          "Action"
         ],
-        "rawgBackground": "https://media.rawg.io/media/games/1e5/1e59099701f55d861ae26905164156fa.jpg"
+        "rawgBackground": "https://media.rawg.io/media/games/f0a/f0ae5322f985cda91e871adcfcb91f6f.jpg"
       },
-      "formatLabel": "FPKG · exFAT · Backport"
+      "formatLabel": "exFAT · PKG · Backport"
     }
   ]
 }
