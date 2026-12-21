@@ -225,7 +225,7 @@ Call of Duty Black Ops Cold War,PPSA01628,FPKG · FFPFSC,"exFAT, FPKG, FFPFSC, F
 Call of Duty Black Ops Cold War,PPSA02053,FPKG · FFPFSC · Backport 4.xx,"FPKG, FFPFSC, exFAT, Folder, APR-EMU, Backport 4.xx",01.041.000
 Call of Duty Modern Warfare 2,PPSA23012,FPKG · exFAT · Backport,"Backport, FPKG, exFAT, APR-EMU, Backport 4.xx, PKG, RAR",01.001
 Call of Duty Modern Warfare 3,PPSA24263,FPKG · exFAT · Backport,"Backport, FPKG, exFAT, Folder, PKG, APR-EMU, Backport 4.xx",01.004.000
-Call of Duty Modern Warfare 3,PPSA01649,FPKG · exFAT · Backport,"Backport, FPKG, exFAT, Folder, APR-EMU, Backport 4.xx, RAR",01.055
+Call of Duty Modern Warfare 4,PPSA01649,FPKG · exFAT · Backport,"Backport, FPKG, exFAT, Folder, APR-EMU, Backport 4.xx, RAR",01.113
 Call of Duty Vanguard,PPSA01687,FPKG · FFPFSC,"exFAT, FPKG, FFPFSC, Folder, APR-EMU, PKG, RAR",01.027
 Call of The Sea,PPSA01546,PKG,"unknown, PKG",02.000
 Cannibal Abduction,PPSA19185,unknown,unknown,01.000.003
@@ -265,6 +265,7 @@ Cocoon,PPSA08766,FPKG · exFAT · Backport,"Backport, FPKG, exFAT, RAR, Backport
 CODE VEIN 2,PPSA23908,exFAT · PKG · Backport 4.xx,"exFAT, Backport 4.xx, PKG",01.001
 Code Violet,PPSA26528,exFAT · PKG · Backport,"Backport, exFAT, Backport 4.xx, Backport 5.xx, PKG, RAR, unknown",01.028
 CODENAME VICE,GAME_D3D731C39E,Backport,Backport,1.0
+CODENAME VICE Ultimate Edition,GAME_CC63E5B1A6,Backport,Backport,01.003
 Coffee Talk,PPSA07057,FPKG · exFAT · Backport,"Backport, FPKG, Folder, PKG, APR-EMU, Backport 4.xx, exFAT",01.000.001
 Coffee Talk Episode 2 Hibiscus & Butterfly,PPSA07053,FPKG · exFAT · Backport,"Backport, FPKG, Folder, PKG, APR-EMU, Backport 4.xx, exFAT",01.120.000
 Commandos Origins,PPSA14708,exFAT · PKG · Backport,"Backport, exFAT, Backport 4.xx, PKG, RAR",01.004
