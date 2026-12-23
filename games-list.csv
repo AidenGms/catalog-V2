@@ -284,6 +284,7 @@ Crash Bandicoot 4 Its About Time,PPSA02433,FPKG · exFAT,"exFAT, FPKG, PKG",01.0
 Crash Bandicoot 4 Its About Time,PPSA02432,FPKG · exFAT,"FPKG, exFAT",01.000.002
 Crazy Chicken Shooter Bundle,PPSA03117,FPKG · exFAT,"exFAT, FPKG, unknown",01.000
 Cricket 24,PPSA16342,FPKG · Folder · Backport,"Backport, FPKG, Folder, PKG, Backport 4.xx",01.000.053
+Cricket 26,PPSA28053,Backport,Backport,01.070
 Crime Boss Rockay City,PPSA06382,exFAT · Backport 4.xx,"exFAT, Backport 4.xx, Backport, ZIP, Backport 5.xx",01.049
 Crime Boss Rockay City The Complete Collection,PPSA06381,exFAT · Backport,"Backport, exFAT, Backport 4.xx, RAR",01.049
 Crimson Desert,PPSA10023,PKG · Backport,"PKG, Backport",01.000.151
@@ -331,6 +332,7 @@ Dead Rising Deluxe Remaster,PPSA18259,exFAT · PKG · Backport 4.xx,"exFAT, RAR,
 Dead Space,PPSA03845,FPKG · exFAT · Backport,"Backport, FPKG, exFAT, PKG, RAR, Backport 4.xx, ZIP",01.000.006
 DEADCRAFT Deluxe Edition,PPSA06929,FPKG · exFAT,"exFAT, FPKG, PKG",01.000.004
 Deadzone Rogue,PPSA26767,FPKG · Folder · Backport,"Backport, FPKG, Folder, PKG, Backport 4.xx",01.001.022
+Death end reQuest Code Z,PPSA25894,Backport,Backport,01.002
 Death Howl,PPSA30896,FPKG · Folder · Backport,"Backport, FPKG, Folder, PKG, Backport 4.xx",01.000.004
 Death Motel,PPSA19908,unknown,unknown,01.000.000
 Death or Treat,PPSA15687,FPKG · Backport 4.xx,"FPKG, Backport 4.xx",01.005.000
@@ -572,6 +574,7 @@ Garfield Kart 2 All You Can Drift,PPSA25839,exFAT · PKG · Backport,"Backport, 
 Garten of Banban,PPSA22369,FPKG · exFAT · Backport,"Backport, FPKG, Folder, PKG, Backport 4.xx, exFAT",01.000.004
 Garten of Banban 2,PPSA22373,FPKG · exFAT · Backport,"Backport, FPKG, Folder, PKG, Backport 4.xx, exFAT",01.000.004
 Gear Club Unlimited 2 Ultimate Edition,PPSA05027,exFAT · PKG · Backport 4.xx,"exFAT, Backport 4.xx, ZIP, PKG",01.001
+Gear Club Unlimited 3,PPSA33917,Backport,Backport,01.001
 Gears of War Reloaded,PPSA17525,FPKG · exFAT · Backport,"exFAT, FPKG, RAR, Backport, Folder, PKG",01.008.001
 Gex Trilogy,PPSA28542,FPKG · exFAT · Backport,"Backport, FPKG, exFAT, Backport 4.xx, PKG, RAR, unknown",01.000
 Ghost Master Resurrection,PPSA34038,exFAT · PKG · Backport 4.xx,"exFAT, PKG, Backport 4.xx",01.000
@@ -589,7 +592,7 @@ Ghostwire Tokyo,PPSA01337,FPKG · exFAT,"exFAT, FPKG, PKG",01.009
 GigaBash Ultimate Edition,PPSA06094,FPKG · Folder · Backport,"Backport, FPKG, Folder, PKG, Backport 4.xx",01.092.000
 Gigantosaurus Dino Kart,PPSA05518,exFAT · PKG · Backport,"Backport, exFAT, APR-EMU, Backport 4.xx, PKG",01.000
 Gloomy Eyes,PPSA30376,unknown,unknown,01.004.000
-GNOSIA,PPSA16093,Backport 4.xx,Backport 4.xx,01.001.000
+GNOSIA,PPSA16093,Backport,"Backport, Backport 4.xx",01.001.000
 Goat Simulator 3,PPSA04159,exFAT · Folder · Backport 4.xx,"exFAT, Folder, Backport 4.xx, PKG",01.002.100
 GOBBLE,PPSA38625,Backport 4.xx,Backport 4.xx,01.003.000
 God bless or Goddess,PPSA33090,unknown,unknown,01.000.001
@@ -1042,7 +1045,7 @@ No Mans Sky,PPSA02110,exFAT · PKG · Backport,"Backport, exFAT, APR-EMU, Backpo
 No Mans Sky,PPSA01412,FPKG · exFAT · Backport 4.xx,"FPKG, exFAT, APR-EMU, Backport 4.xx",07.004.000
 No More Heroes 3,PPSA07576,exFAT · PKG · Backport,"Backport, exFAT, PKG, unknown",01.004
 No Sleep For Kaname Date From AI THE SOMNIUM FILES,PPSA22652,FPKG · Backport 4.xx,"FPKG, Backport 4.xx",01.002
-No Son of Mine,PPSA17791,unknown,unknown,01.000.002
+No Son Of Mine,PPSA17791,Backport,"Backport, unknown",01.000.002
 Nobody Saves the World,PPSA03332,FPKG · exFAT · Backport 4.xx,"exFAT, FPKG, PKG, Backport 4.xx",01.000.002
 Nobody Wants to Die,PPSA19155,unknown,unknown,01.000.001
 Not For Broadcast VR,PPSA08715,unknown,unknown,01.010.000
@@ -1138,6 +1141,7 @@ Poppy Playtime Chapter 4,PPSA25063,FPKG · APR-EMU · Backport 4.xx,"FPKG, APR-E
 Poppy Playtime Chapter 4,PPSA36543,FPKG · exFAT · Backport,"7z, Backport, FPKG, APR-EMU, Backport 5.xx, exFAT, PKG",02.000.000
 Port Royale 4,PPSA02815,PKG,PKG,01.004.000
 Port World (Unofficial Port),PPSA99180,exFAT,exFAT,01.000
+Portrait of a Torn,PPSA34175,Backport,Backport,01.003
 Post Trauma,PPSA11002,exFAT · PKG · Backport,"Backport, exFAT, Backport 4.xx, PKG, unknown",02.001
 POST VOID,PPSA06657,unknown,unknown,01.000.000
 POSTAL Brain Damaged,PPSA18144,FPKG · Folder · Backport,"Backport, FPKG, Folder, PKG, APR-EMU, Backport 4.xx",01.000.007
