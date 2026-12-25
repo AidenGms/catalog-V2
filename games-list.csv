@@ -50,6 +50,7 @@ Alien Rogue Incursion,PPSA06448,Backport 5.50,"Backport 5.50, Backport",01.009
 Alien Rogue Incursion Evolved Part One Deluxe Edition,PPSA30391,FPKG · Folder · Backport,"Backport, FPKG, Folder, PKG, APR-EMU",01.000.009
 Aliens Dark Descent,PPSA08312,exFAT · PKG · Backport,"Backport, exFAT, Backport 4.xx, PKG, ZIP, Backport 5.xx",01.000
 Aliens Fireteam Elite,PPSA03393,exFAT · PKG,"exFAT, PKG",01.040
+Aliens Fireteam Elite 2,PPSA29920,Backport,Backport,01.001
 Alisa Developers Cut,PPSA14735,unknown,unknown,01.003.000
 Alone in the Dark,PPSA08240,PKG · Backport,"PKG, Backport",01.000
 Alone In The Dark,PPSA08135,FPKG · exFAT · Backport,"Backport, FPKG, exFAT, Folder, Backport 4.xx, ZIP, Backport 5.xx, PKG",01.008
@@ -102,8 +103,8 @@ Ascendshaft,PPSA12408,unknown,unknown,01.000.001
 Assassins Creed Black Flag Resynced Deluxe Edition,PPSA28183,FPKG · exFAT · Backport,"Backport, FPKG, Folder, PKG, APR-EMU, 7z, Backport 4.xx, Backport 10.xx, exFAT",01.006.038
 Assassins Creed Mirage,PPSA07230,FPKG · exFAT · Backport 4.xx,"exFAT, FPKG, APR-EMU, Backport 4.xx, PKG",01.012
 Assassins Creed Mirage,PPSA07231,FPKG · exFAT · Backport 4.xx,"FPKG, exFAT, APR-EMU, Backport 4.xx",01.012.000
-Assassins Creed Shadows,PPSA20397,FPKG · exFAT · Backport,"Backport, FPKG, exFAT, Folder, PKG, APR-EMU, Backport 4.xx, RAR",01.019.076
 Assassins Creed Shadows,PPSA20396,PKG · Backport 4.xx,"PKG, RAR, Backport 4.xx",01.019.076
+Assassins Creed Shadows Premium Edition,PPSA20397,FPKG · exFAT · Backport,"Backport, FPKG, exFAT, Folder, PKG, APR-EMU, Backport 4.xx, RAR",01.019.076
 Assassins Creed Valhalla,PPSA01490,exFAT · PKG,"PKG, exFAT, APR-EMU",01.000
 Assassins Creed Valhalla,PPSA01491,FPKG · exFAT,"FPKG, exFAT, APR-EMU, RAR",01.070
 Assassins Creed Valhalla Complete Edition,PPSA01532,exFAT · PKG,"exFAT, PKG",01.070
@@ -731,6 +732,7 @@ Infinity Strash DRAGON QUEST The Adventure of Dai,PPSA09453,FPKG · exFAT · Bac
 Infliction Extended Cut,PPSA02688,FPKG · exFAT,"exFAT, FPKG, PKG, unknown",01.003.000
 Inscryption,PPSA07022,unknown,unknown,01.000.003
 Insomnis,PPSA06829,PKG,"unknown, PKG",01.000.001
+Instant Sports All Stars,PPSA07520,exFAT,exFAT,01.000
 Instant Sports Plus,PPSA04319,exFAT · PKG,"exFAT, PKG",01.002.001
 Into Black,PPSA27338,unknown,unknown,01.724.338
 Into The Radius,PPSA23650,unknown,unknown,01.140.000
